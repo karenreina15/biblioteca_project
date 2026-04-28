@@ -20,8 +20,7 @@ Git
 
 **Clona o haz fork de este repositorio en tu cuenta de GitHub:**
 
-git clone https://github.com/karenreina15/biblioteca_project
-git clone 
+git clone https://github.com/karenreina15/biblioteca_project.git 
 
 cd biblioteca\_project
 
